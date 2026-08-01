@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StyleHub - Products</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<nav>
+
+<div class="logo">
+<img src="images/logo.png" alt="Logo">
+<h2>StyleHub</h2>
+</div>
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="menu.html" class="active">Products</a></li>
+<li><a href="wishlist.html">Wishlist</a></li>
+<li><a href="cart.html">
+Cart (<span id="cart-count">0</span>)
+</a></li>
+<li><a href="orders.html">Orders</a></li>
+<li><a href="account.html">Account</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+
+</nav>
+</header>
+
+<section class="container">
+
+<h1>Our Products</h1>
+
+<input
+type="text"
+id="search"
+placeholder="Search Products..."
+onkeyup="searchProduct()">
+
+<div class="filter-buttons">
+
+<button onclick="filterProducts('all')">
+All
+</button>
+
+<button onclick="filterProducts('men')">
+Men
+</button>
+
+<button onclick="filterProducts('women')">
+Women
+</button>
+
+<button onclick="filterProducts('kids')">
+Kids
+</button>
+
+<button onclick="filterProducts('shoes')">
+Shoes
+</button>
+
+<button onclick="filterProducts('accessories')">
+Accessories
+</button>
+
+</div>
+
+<div id="products" class="products">
+
+<!-- Products loaded from script.js -->
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>StyleHub</h3>
+
+<p>
+Trendy Fashion for Men, Women & Kids.
+</p>
+
+<p>
+© 2026 StyleHub. All Rights Reserved.
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

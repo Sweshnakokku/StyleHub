@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shopping Cart | StyleHub</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+
+<img src="images/logo.png" alt="StyleHub Logo">
+
+<h2>StyleHub</h2>
+
+</div>
+
+<ul class="nav-links">
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="menu.html">Products</a></li>
+
+<li><a href="wishlist.html">Wishlist</a></li>
+
+<li><a href="cart.html" class="active">Cart</a></li>
+
+<li><a href="orders.html">Orders</a></li>
+
+<li><a href="account.html">Account</a></li>
+
+<li><a href="about.html">About</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<section class="container">
+
+<h1>Shopping Cart</h1>
+
+<div id="cart-items">
+
+<!-- Cart Items Will Display Here -->
+
+</div>
+
+<div class="cart-summary">
+
+<h2>Order Summary</h2>
+
+<p>
+
+Total :
+₹<span id="total-price">0</span>
+
+</p>
+
+<input
+type="text"
+id="coupon"
+placeholder="Enter Coupon Code">
+
+<button onclick="applyCoupon()">
+
+Apply Coupon
+
+</button>
+
+<p>
+
+Discount :
+₹<span id="discount">0</span>
+
+</p>
+
+<h2>
+
+Final Total :
+₹<span id="final-total">0</span>
+
+</h2>
+
+<button onclick="clearCart()">
+
+Clear Cart
+
+</button>
+
+<a href="checkout.html">
+
+<button>
+
+Proceed To Checkout
+
+</button>
+
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="footer-container">
+
+<div class="footer-section">
+
+<h3>StyleHub</h3>
+
+<p>
+
+Your destination for trendy fashion.
+
+</p>
+
+</div>
+
+<div class="footer-section">
+
+<h3>Quick Links</h3>
+
+<p><a href="index.html">Home</a></p>
+
+<p><a href="menu.html">Products</a></p>
+
+<p><a href="about.html">About</a></p>
+
+<p><a href="contact.html">Contact</a></p>
+
+</div>
+
+<div class="footer-section">
+
+<h3>Contact</h3>
+
+<p>📍 Hyderabad, India</p>
+
+<p>📧 support@stylehub.com</p>
+
+</div>
+
+</div>
+
+<hr>
+
+<p class="copyright">
+
+© 2026 StyleHub. All Rights Reserved.
+
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

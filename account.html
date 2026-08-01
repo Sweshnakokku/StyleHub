@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Account | StyleHub</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+
+<img src="images/logo.png" alt="StyleHub Logo">
+
+<h2>StyleHub</h2>
+
+</div>
+
+<ul class="nav-links">
+
+<li><a href="index.html">Home</a></li>
+<li><a href="menu.html">Products</a></li>
+<li><a href="wishlist.html">Wishlist</a></li>
+<li><a href="cart.html">Cart</a></li>
+<li><a href="orders.html">Orders</a></li>
+<li><a href="account.html" class="active">Account</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<section class="container">
+
+<h1>My Account</h1>
+
+<form id="account-form">
+
+<label>Full Name</label>
+
+<input
+type="text"
+id="username"
+placeholder="Enter your full name"
+required>
+
+<label>Email Address</label>
+
+<input
+type="email"
+id="useremail"
+placeholder="Enter your email"
+required>
+
+<label>Password</label>
+
+<input
+type="password"
+id="password"
+placeholder="Enter your password"
+required>
+
+<button type="submit">
+
+Save Profile
+
+</button>
+
+</form>
+
+<br>
+
+<div id="profile">
+
+<!-- Profile details will be displayed here -->
+
+</div>
+
+<br>
+
+<button onclick="logout()">
+
+Logout
+
+</button>
+
+</section>
+
+<footer>
+
+<div class="footer-container">
+
+<div class="footer-section">
+
+<h3>StyleHub</h3>
+
+<p>
+Your one-stop destination for trendy fashion and accessories.
+</p>
+
+</div>
+
+<div class="footer-section">
+
+<h3>Quick Links</h3>
+
+<p><a href="index.html">Home</a></p>
+<p><a href="menu.html">Products</a></p>
+<p><a href="about.html">About</a></p>
+<p><a href="contact.html">Contact</a></p>
+
+</div>
+
+<div class="footer-section">
+
+<h3>Contact</h3>
+
+<p>📍 Hyderabad, India</p>
+<p>📧 support@stylehub.com</p>
+
+</div>
+
+</div>
+
+<hr>
+
+<p class="copyright">
+
+© 2026 StyleHub. All Rights Reserved.
+
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
